@@ -100,9 +100,9 @@ if (navToggle && navLinks) {
   }
   function currentPalette() {
     return {
-      blue: readColor('--blue', '#3E7BFA'),
-      cyan: readColor('--cyan', '#5ED4F0'),
-      gold: readColor('--gold', '#E3A857'),
+      blue: readColor('--brown', '#795548'),
+      cyan: readColor('--terracotta', '#B76E4C'),
+      gold: readColor('--olive', '#747653'),
     };
   }
   let palette = currentPalette();

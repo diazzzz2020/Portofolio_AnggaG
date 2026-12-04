@@ -1,373 +1,462 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Angga Gustian — Portofolio</title>
-<meta name="description" content="Portofolio pribadi — profil, pendidikan, pengalaman, dan proyek.">
-<meta name="theme-color" content="#0A0E1A">
-<script>
-  /* Set tema sebelum CSS dirender agar tidak "berkedip" (flash).
-     Urutan prioritas: pilihan tersimpan (localStorage) > preferensi sistem perangkat. */
-  (function () {
-    try {
-      var saved = localStorage.getItem('theme');
-      var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
-      document.documentElement.setAttribute('data-theme', theme);
-    } catch (e) {
-      document.documentElement.setAttribute('data-theme', 'dark');
-    }
-  })();
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Angga Gustian — Portofolio</title>
+  <meta name="description" content="Portofolio pribadi — profil, pendidikan, pengalaman, dan proyek.">
+  <meta name="theme-color" content="#F5EFE3">
+  <script>
+    /* Set tema sebelum CSS dirender agar tidak "berkedip" (flash).
+       Urutan prioritas: pilihan tersimpan (localStorage) > preferensi sistem perangkat. */
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500;1,700&family=Lato:ital,wght@0,400;0,700;1,400&family=Caveat:wght@500;600&family=Courier+Prime:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<!-- ============ NAVIGASI ============ -->
-<header class="nav">
-  <a href="#top" class="nav__brand">AG<span class="dot">.</span></a>
-  <nav class="nav__links">
-    <a href="#profil">Profil</a>
-    <a href="#pendidikan">Pendidikan</a>
-    <a href="#pengalaman">Pengalaman</a>
-    <a href="#proyek">Proyek</a>
-    <a href="#prestasi">Prestasi</a>
-    <a href="#kontak" class="nav__cta">Kontak</a>
-  </nav>
-  <div class="nav__right">
-    <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema terang/gelap" aria-pressed="false">
-      <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-        <circle cx="12" cy="12" r="4.4"></circle>
-        <path d="M12 2.5v2.6M12 18.9v2.6M4.6 4.6l1.9 1.9M17.5 17.5l1.9 1.9M2.5 12h2.6M18.9 12h2.6M4.6 19.4l1.9-1.9M17.5 6.5l1.9-1.9"></path>
-      </svg>
-      <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M20.6 15.2A8.6 8.6 0 1 1 8.8 3.4a7 7 0 0 0 11.8 11.8Z"></path>
-      </svg>
-    </button>
-    <button class="nav__toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</header>
+  <!-- ============ NAVIGASI ============ -->
+  <header class="nav">
+    <a href="#top" class="nav__brand">AG<span class="dot">.</span></a>
+    <nav class="nav__links">
+      <a href="#profil">Profil</a>
+      <a href="#pendidikan">Pendidikan</a>
+      <a href="#pengalaman">Pengalaman</a>
+      <a href="#proyek">Proyek</a>
+      <a href="#prestasi">Prestasi</a>
+      <a href="#kontak" class="nav__cta">Kontak</a>
+    </nav>
+    <div class="nav__right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema terang/gelap" aria-pressed="false">
+        <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4.4"></circle>
+          <path
+            d="M12 2.5v2.6M12 18.9v2.6M4.6 4.6l1.9 1.9M17.5 17.5l1.9 1.9M2.5 12h2.6M18.9 12h2.6M4.6 19.4l1.9-1.9M17.5 6.5l1.9-1.9">
+          </path>
+        </svg>
+        <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M20.6 15.2A8.6 8.6 0 1 1 8.8 3.4a7 7 0 0 0 11.8 11.8Z"></path>
+        </svg>
+      </button>
+      <button class="nav__toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
 
-<!-- ============ HERO / HUB VISUAL ============ -->
-<section id="top" class="hero">
-  <div class="hero__graph" id="heroGlobe" aria-hidden="true">
-    <!-- Globe 3D & cincin orbit digambar via Three.js di script.js -->
-  </div>
-  <div class="hero__content">
-    <p class="eyebrow">Portofolio &mdash; 2026</p>
-    <h1 class="hero__title">Halo, saya<br><span class="accent">Angga Gustian</span></h1>
-    <p class="hero__tagline">
-      Merupakan FreshGraduate dari  <strong style="color: #E3A857;">Jurusan Teknik Informatika</strong>, <strong>Universitas Islam Negeri Sunan Gunung Djati Bandung</strong> —
-      Halaman ini akan menginformasikan terkait pengalaman serta kemampuan hardskill maupun softskill saya sebagai pertimbangan agar dapat bergabung dalam Instansi pada progam MagangHub ini.
-    </p>
-    <div class="hero__actions">
-      <a href="#proyek" class="btn btn--primary">Lihat Proyek</a>
-      <a href="assets/CV_Angga_Gustian.pdf" class="btn btn--ghost" download>Unduh CV (PDF)</a>
+  <!-- ============ HERO / HUB VISUAL ============ -->
+  <section id="top" class="hero">
+    <div class="hero__graph" id="heroGlobe" aria-hidden="true">
+      <!-- Globe 3D & cincin orbit digambar via Three.js di script.js -->
     </div>
-  </div>
-</section>
-
-<main>
-
-<!-- ============ DASHBOARD RINGKAS ============ -->
-<section id="dashboard" class="section dashboard reveal">
-  <p class="section__label">Ringkasan</p>
-  <div class="dashboard__grid">
-    <div class="dboard-card dboard-card--profile">
-      <div class="dboard-card__photo">
-        <img src="assets/kuliah.jpeg" alt="Foto Angga Gustian" onerror="this.parentElement.style.display='none'">
-      </div>
-      <div class="dboard-card__info">
-        <h2>Angga Gustian</h2>
-        <p class="dboard-card__role">Fresh Graduate Teknik Informatika</p>
-        <p class="dboard-card__bio">Terbiasa membangun web dengan Laravel, mengelola data dan laporan secara rapi, serta memimpin tim lintas organisasi kampus selama 3+ tahun.</p>
-        <span class="pill pill--status"><span class="pill__dot"></span>Terbuka untuk Program Magang</span>
-      </div>
-    </div>
-    <div class="dboard-card dboard-card--stat">
-      <span class="dboard-card__value">3.88</span>
-      <span class="dboard-card__label">IPK / 4.00</span>
-    </div>
-    <div class="dboard-card dboard-card--stat">
-      <span class="dboard-card__value">3+</span>
-      <span class="dboard-card__label">Tahun Organisasi</span>
-    </div>
-    <div class="dboard-card dboard-card--stat">
-      <span class="dboard-card__value">2</span>
-      <span class="dboard-card__label">Magang Profesional</span>
-    </div>
-    <div class="dboard-card dboard-card--contact">
-      <a href="mailto:diazzangga3@gmail.com">Email</a>
-      <a href="https://wa.me/+6282123306038">WhatsApp</a>
-      <a href="#kontak">Kontak Lengkap</a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PROFIL ============ -->
-<section id="profil" class="section reveal">
-  <p class="section__label">01 — Profil</p>
-  <div class="profil__grid">
-    <div class="profil__photo">
-      <img src="assets/poto.jpeg" alt="Foto profil Angga Gustian" onerror="this.parentElement.style.display='none'">
-    </div>
-    <div class="profil__text">
-      <p>
-        Saya memiliki pengalaman hardskill maupaun softskill yang sering dilaksanakan pada saat sekolah maupun kuliah,
-        untuk hardskill saya telah membangun projek dari tugas maupun bukan dengan memanfaatkan framework untuk kebutuhan User Interface seperti Bootstrap dan untuk Backend nya menggunakan laravel sehingga saya sudah familiar terhadap hal tersebut,
-        Juga saya telah mengikuti sertifikasi untuk Data Engineering yang diselenggarakan oleh Data Academy dan Pasas Intstitue yang dilaksanakan selama 3 hari,
-        serta saya ahli dalam pengolahan / manajerial Administrasi seperti pembuatan laporan, meng automatisasi kan data menggunakan excel serta bahan untuk expose yaitu PowerPoint dengan pengalaman lebih dari 2 Tahun.
-        <br><br>
-        Untuk SoftSkill saya berpengalaman lebih dari 3 tahun hasil dari pada mengikuti organisasi dari dalam maupun luar kampus dengan kemampuan seperti kepemimpinan, manajemen waktu, pemecahan masalah, dan berpikir kritis sehingga insyaallah saya dapat beradaptasi dengan cepat dengan budaya dan tradisi yang ada.
+    <figure class="hero__print">
+      <img src="assets/poto.jpeg" alt="Foto Angga Gustian" onerror="this.parentElement.style.display='none'">
+      <figcaption>Angga Gustian</figcaption>
+    </figure>
+    <div class="hero__content">
+      <p class="eyebrow">Portofolio &mdash; 2026</p>
+      <h1 class="hero__title"><span class="hero__hello">Halo, saya</span><br><span class="accent">Angga Gustian</span>
+      </h1>
+      <p class="hero__tagline">
+        Merupakan FreshGraduate dari <strong class="hl">Jurusan Teknik Informatika</strong>, <strong>Universitas Islam
+          Negeri Sunan Gunung Djati Bandung</strong> —
+        Halaman ini akan menginformasikan terkait pengalaman serta kemampuan hardskill maupun softskill saya sebagai
+        pertimbangan agar dapat bergabung dalam Instansi pada progam MagangHub ini.
       </p>
-      <ul class="profil__facts">
-        <li><span>Domisili</span>Kabupaten Bandung, Provinsi Jawa Barat</li>
-        <li><span>Email</span>diazzangga3@gmail.com</li>
-        <li><span>Telepon</span>+62 821 2330 6038</li>
-        <li><span>Instagram</span>@anggag__</li>
-        <li><span>LinkedIn</span>https://www.linkedin.com/in/angga-gustian-061312342</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PENDIDIKAN ============ -->
-<section id="pendidikan" class="section reveal">
-  <p class="section__label">02 — Pendidikan</p>
-  <ol class="timeline">
-    <li class="timeline__item reveal">
-      <div class="timeline__body">
-        <div class="timeline__photo">
-          <img src="assets/kuliah.jpeg" alt="Dokumentasi UIN Sunan Gunung Djati Bandung" onerror="this.parentElement.style.display='none'">
-        </div>
-        <div class="timeline__content">
-          <span class="timeline__date">2022 — 2026</span>
-          <h3>Universitas Islam Negeri Sunan Gunung Djati Bandung</h3>
-          <p>S1 Teknik Informatika · IPK 3.88/4.00</p>
-          <p class="muted">Tugas Akhir saya terfokus pada sistem AI untuk pendeteksian pada Gambar, juga telah membangun beberapa projek dengan menghasilkan website dari beberapa dalam tugas maupun bisnis sehingga ini sangat sejalur dalam rekrutment MagangHub ini dengan bidang yang saya pilih.</p>
-        </div>
-      </div>
-    </li>
-    <li class="timeline__item reveal">
-      <div class="timeline__body">
-        <div class="timeline__photo">
-          <img src="assets/sma.jpeg" alt="Dokumentasi SMAN 1 Ciparay" onerror="this.parentElement.style.display='none'">
-        </div>
-        <div class="timeline__content">
-          <span class="timeline__date">2019 — 2022</span>
-          <h3>SMAN 1 Ciparay</h3>
-          <p>Jurusan IPA · Nilai Rata-Rata Akhir 87.02/100</p>
-          <p class="muted">Pada saat saya SMA saya aktif dalam ekstrakulikuler Non-Akademik yaitu pada Bidang Olahraga Karate yang sebelumnya saya mendaftar ke SMA ini juga menggunakan Jalur Prestasi Karate,
-            Saya telah menjuarai berbagai tingkat Kejuaraan dimulai dari Se-Kebaputen hingga Nasional. Dengan Prestasi tertinggi saya yaitu pada saat mau menyelesaikan SMA ini
-            saya menjuarai Kejuaraan Nasional Piala Menteri Agama sebagai juara 1 Kata Beregu Putra dan Juara 2 Kata perorangan Putra pada tahun 2022.
-          </p>
-        </div>
-      </div>
-    </li>
-  </ol>
-</section>
-
-<!-- ============ PENGALAMAN ============ -->
-<section id="pengalaman" class="section reveal">
-  <p class="section__label">03 — Pengalaman Kerja</p>
-  <p>Saya memiliki pengalaman Kerja pada saat saya duduk dibangku mahasiswa dengan detailnya sebagai berikut.</p>
-  <ol class="timeline">
-    <li class="timeline__item reveal">
-      <div class="timeline__body">
-        <div class="timeline__photo">
-          <img src="assets/cdc.jpeg" alt="Dokumentasi Career Development Center UIN Bandung" onerror="this.parentElement.style.display='none'">
-        </div>
-        <div class="timeline__content">
-          <p class="section__label">Career Development Center Universitas Islam Negeri Sunan Gunung Djati Bandung</p>
-          <span class="timeline__date">September 2024 — Juni 2026</span>
-          <h3>PIC Media dan Desain / Mengelola media sosial CDC UIN Bandung pada Instagram, Youtube serta membuat Pamflet atau Flayer untuk kegiatan kegiatan CDC UIN Bandung ini.</h3>
-          <p class="muted">Dokumentasi serta After Movie Kegiatan Ter arsipkan pada media sosial CDC juga pada saat dikelola sama saya follower bertambah cukup signifikan dari semulanya 10,8 k menjadi 15k
-            serta pada awal awal magang di CDC ini saya telah menyelesaikan dalam pengelolaan database tracer studi tahun anggaran 2024 sebanyak -+ 74 Jurusan di UIN Bandung
-          </p>
-        </div>
-      </div>
-    </li>
-    <li class="timeline__item reveal">
-      <div class="timeline__body">
-        <div class="timeline__photo">
-          <img src="assets/diskominfo.jpeg" alt="Dokumentasi Diskominfo Provinsi Jawa Barat" onerror="this.parentElement.style.display='none'">
-        </div>
-        <div class="timeline__content">
-          <p class="section__label">Dinas Komunikasi dan Informatika Provinsi Jawa Barat</p>
-          <span class="timeline__date">Juli 2024 — Januari 2025</span>
-          <h3>EGoverment / Magang</h3>
-          <p class="muted">Menyediakan Jaringan Internet untuk OPD OPD di Ruang Lingkup Pemerintah Provinsi jawa Barat yang mengajukan sehingga dapat dimanfaatkan dengan baik oleh OPD OPD,
-            Melaksanakan Video Conference / Live Streaming dalam agenda kegiatan Pemerintah Provinsi Jawa Barat dengan jobdsk detailnya sebagai kameramen, pengoprasian OBS / Vmix (software untuk pengelolan hasil shoot kamera).
-          </p>
-        </div>
-      </div>
-    </li>
-  </ol>
-
-  <br>
-  <p class="section__label">04 — Pengalaman Organisasi</p>
-  <p>Saya memiliki pengalaman Organisasi pada saat saya masa kuliah didalam maupun diluar kampus sebagai berikut.</p>
-  <ol class="timeline">
-    <li class="timeline__item reveal">
-      <div class="timeline__body">
-        <div class="timeline__photo">
-          <img src="assets/ipmakab.jpeg" alt="Dokumentasi IPMAKAB" onerror="this.parentElement.style.display='none'">
-        </div>
-        <div class="timeline__content">
-          <p class="section__label">Ikatan Pelajar dan Mahasiswa Kabupaten Bandung (IPMAKAB) periode 2025 - 2026</p>
-          <span class="timeline__date">Februari 2025 — Januari 2026</span>
-          <h3>Bendahara Umum</h3>
-          <p class="muted">Mengelola pengeluaran dan pemasukan keuangan organisasi, Membuat Draft Sponsor untuk kegiatan IPMAKAB, membimbing anggota dalam penyusuan Rancangan Anggara Biaya dalam menjalankan Program Kerja</p>
-        </div>
-      </div>
-    </li>
-    <li class="timeline__item reveal">
-      <div class="timeline__body">
-        <div class="timeline__photo">
-          <img src="assets/himatif.jpeg" alt="Dokumentasi HMJ Teknik Informatika" onerror="this.parentElement.style.display='none'">
-        </div>
-        <div class="timeline__content">
-          <p class="section__label">Himpunan Mahasiswa Jurusan Teknik Informatika periode 2025 - 2026</p>
-          <span class="timeline__date">April 2025 — Januari 2026</span>
-          <h3>Kepala Bidang Pengembangan Aparatur Organisasi</h3>
-          <p class="muted">Mengembangkan potensi mahasiswa jurusan teknik informatika dengan mengadakan latihan kepemimpinan mahasiswa yang dibagi menjadi 2 kategori yaitu untuk mahasiswa baru (Ospek Jurusan) dan lanjut (Informatics Leadership Class),
-            Mestabilisasikan kondisi organisasi bila memang ada penurunan karakteristik organisasi,
-            menyalurkan mahasiswa ke organisasi luar himpunan jurusan sehingga dapat mengontrol ketika menjabat di luar organisasi himpunan jurusan.
-          </p>
-        </div>
-      </div>
-    </li>
-    <li class="timeline__item reveal">
-      <div class="timeline__body">
-        <div class="timeline__photo">
-          <img src="assets/dema.jpeg" alt="Dokumentasi DEMA Fakultas Sains dan Teknologi" onerror="this.parentElement.style.display='none'">
-        </div>
-        <div class="timeline__content">
-          <p class="section__label">Dewan Eksekutif Mahasiswa Fakultas Sains dan Teknologi</p>
-          <span class="timeline__date">Agustus 2023 — April 2024</span>
-          <h3>Anggota Bidang Sosial dan Masyarakat</h3>
-          <p class="muted">Ketua Pelaksana pada Pengabdian Kepada Masyarakat secara langsung yang dilaksanakan selama 10 Hari pada tanggal 1 - 10 Februari 2024 di Kp Merak Dampit Desa Cimenyan Kecamatan Cimenyan,
-            Meng angtualisasikan program kerja dengan tema khusus membudayakan kembali batik dengan membuat ketentuan dipakai setiap hari rabu untuk mahasiswa fakultas sains dan teknologi UIN Sunan Gunung Djati Bandung,
-            Melaksanakan Penyaluran Uang Kas dan Sponsor kepada Yayasan Yatim Piatu guna dimanfaat kan oleh orang yang lebih mementingkan.
-          </p>
-        </div>
-      </div>
-    </li>
-  </ol>
-</section>
-
-<!-- ============ PROYEK ============ -->
-<section id="proyek" class="section reveal">
-  <p class="section__label">05 — Proyek</p>
-  <div class="cards">
-    <article class="card">
-      <h3>Deteksi Gambar Pornografi</h3>
-      <p>Dapat mendeteksi gambar dengan objek yang termasuk pada gambar pornografi dan meng klasifikasikannya,
-        Disini saya menggunakan bahasa pemrograman python karena leebih mudah dipahami dengan memanfaatkan dataset dari hasil agregasi 3 sumber opensource,
-        dan hasilnya sesuai dengan tujuannya yaitu sistem dapat mendeteksi gambar yang dikategorikan pornografi sesuai regulasi yang berlaku di Indonesia.</p>
-      <div class="card__tags">
-        <span>Python</span><span>AI Engineer</span><span>Deep Learning</span><span>Image Detection</span>
-      </div>
-      <a href="https://github.com/diazzzz2020/DeteksiGambarPornografi.github.io.git" class="card__link">Lihat repositori →</a>
-    </article>
-    <article class="card">
-      <h3>Deteksi Ujaran Kebencian</h3>
-      <p>Membuat sistem yang dapat meng automatisasi pada teks terkait ujaran kebencian yang sekarang ini sudah banyak terjadi di media sosial, 
-        pada proyek ini kami menggunakan bahasa pemrograman HTML sebagai halaman utamanya dan juga python sebagai pemrosesan untuk menampilkan hasil setelah di proceesing dan kami meng scraping data dengan total 12 ribu teks dari berbagai komentar di sosial media terkait ujaran kebencian,
-        untuk hasilnya sistem dapat mendeteksi kalimat atau komentar yang dapat dikategorikan bahwa kalimat tersebut merupakan ujaran kebencian.</p>
-      <div class="card__tags">
-        <span>HTML</span><span>UI/UX</span><span>python</span><span>NLP</span>
-      </div>
-      <a href="https://github.com/diazzzz2020/Hate-Specch-UAS.git" class="card__link">Lihat repositori →</a>
-    </article>
-    <article class="card">
-      <h3>Sistem Informasi Wifi Publik (SIWAP) Jawa Barat</h3>
-      <p>Dikarenakan belum tersedianya sistem informasi terkait penyediaan wifi publik gratis yang disediakan oleh DISKOMINFO Jawa Barat, Disini Kami mencoba untuk membangun sistem informasi berbasis mobile untuk infirmasi terkait titik titik lokasi wifi publik tersedia di wilayah Jawa Barat,
-        Ini merupakan projek tim dimana saya memiliki peran sebagai Project Manager yang tugasnya membuat konsepan serta membuat rancangan untuk diterapkan yang nantinya akan diimplementasikan oleh tim dan untuk data lokasi bersumber dari DISKOMINFO Jawa Barat tahun 2024,
-        Hasil dari proyek ini adah terbangunnya sistem informasi berbasis mobile aplikasi untuk penyediaan informasi wifi publik di wilayah Jawa Barat pada tahun 2024.</p>
-      <div class="card__tags">
-        <span>Flutter</span><span>Dart</span><span>Mobile Aplication</span><span>Information System</span><span>Project Manager</span>
-      </div>
-      <a href="https://github.com/diazzzz2020/SIWAP.git" class="card__link">Lihat repositori →</a>
-    </article>
-  </div>
-</section>
-
-<!-- ============ PRESTASI ============ -->
-<section id="prestasi" class="section reveal">
-  <p class="section__label">06 — Prestasi &amp; Sertifikasi</p>
-  <div class="prestasi-list">
-    <div class="prestasi-item reveal">
-      <div class="prestasi-item__photo">
-        <img src="assets/karate.jpeg" alt="Dokumentasi Nama Kompetisi" onerror="this.parentElement.style.display='none'">
-      </div>
-      <div class="prestasi-item__content">
-        <span class="mono">2019 - 2022</span>
-        <p>Juara 1 Kata Perorangan Putra — KEJURNAS BKC PIALA MENTERI AGAMA</p>
-        <a class="prestasi-item__link" href="assets/prestasi.pdf" target="_blank" rel="noopener">Lihat Sertifikat ↗</a>
+      <div class="hero__actions">
+        <a href="#proyek" class="btn btn--primary">Lihat Proyek</a>
+        <a href="assets/CV%20Angga%20Gustian.pdf" class="btn btn--ghost" download>Unduh CV (PDF)</a>
       </div>
     </div>
-    <div class="prestasi-item reveal">
-      <div class="prestasi-item__photo">
-        <img src="assets/pasas.png" alt="Dokumentasi Sertifikasi" onerror="this.parentElement.style.display='none'">
+  </section>
+
+  <main>
+
+    <!-- ============ DASHBOARD RINGKAS ============ -->
+    <section id="dashboard" class="section dashboard reveal">
+      <p class="section__label">Ringkasan</p>
+      <div class="dashboard__grid">
+        <div class="dboard-card dboard-card--profile">
+          <div class="dboard-card__photo">
+            <img src="assets/kuliah.jpeg" alt="Foto Angga Gustian" onerror="this.parentElement.style.display='none'">
+          </div>
+          <div class="dboard-card__info">
+            <h2>Angga Gustian</h2>
+            <p class="dboard-card__role">Fresh Graduate Teknik Informatika</p>
+            <p class="dboard-card__bio">Terbiasa membangun web dengan Laravel, mengelola data dan laporan secara rapi,
+              serta memimpin tim lintas organisasi kampus selama 3+ tahun.</p>
+          </div>
+        </div>
+        <div class="dboard-card dboard-card--stat">
+          <span class="dboard-card__value">3.88</span>
+          <span class="dboard-card__label">IPK / 4.00</span>
+        </div>
+        <div class="dboard-card dboard-card--stat">
+          <span class="dboard-card__value">3+</span>
+          <span class="dboard-card__label">Tahun Organisasi</span>
+        </div>
+        <div class="dboard-card dboard-card--stat">
+          <span class="dboard-card__value">3</span>
+          <span class="dboard-card__label">Magang Profesional</span>
+        </div>
+        <div class="dboard-card dboard-card--contact">
+          <a href="mailto:diazzangga3@gmail.com">Email</a>
+          <a href="https://wa.me/+6282123306038">WhatsApp</a>
+          <a href="#kontak">Kontak Lengkap</a>
+        </div>
       </div>
-      <div class="prestasi-item__content">
-        <span class="mono">2025</span>
-        <p>Certified International Specialist in Data Engineering — Pasas Institute</p>
-        <a class="prestasi-item__link" href="assets/cisde-pasas.pdf" target="_blank" rel="noopener">Lihat Sertifikat ↗</a>
+    </section>
+
+    <!-- ============ PROFIL ============ -->
+    <section id="profil" class="section reveal">
+      <p class="section__label">01 — Profil</p>
+      <div class="profil__grid">
+        <div class="profil__photo">
+          <img src="assets/poto.jpeg" alt="Foto profil Angga Gustian" onerror="this.parentElement.style.display='none'">
+        </div>
+        <div class="profil__text">
+          <p>
+            Saya memiliki pengalaman hardskill maupaun softskill yang sering dilaksanakan pada saat sekolah maupun
+            kuliah,
+            untuk hardskill saya telah membangun projek dari tugas maupun bukan dengan memanfaatkan framework untuk
+            kebutuhan User Interface seperti Bootstrap dan untuk Backend nya menggunakan laravel sehingga saya sudah
+            familiar terhadap hal tersebut,
+            Juga saya telah mengikuti sertifikasi untuk Data Engineering yang diselenggarakan oleh Data Academy dan
+            Pasas Intstitue yang dilaksanakan selama 3 hari,
+            serta saya ahli dalam pengolahan / manajerial Administrasi seperti pembuatan laporan, meng automatisasi kan
+            data menggunakan excel serta bahan untuk expose yaitu PowerPoint dengan pengalaman lebih dari 2 Tahun.
+            <br><br>
+            Untuk SoftSkill saya berpengalaman lebih dari 3 tahun hasil dari pada mengikuti organisasi dari dalam maupun
+            luar kampus dengan kemampuan seperti kepemimpinan, manajemen waktu, pemecahan masalah, dan berpikir kritis
+            sehingga insyaallah saya dapat beradaptasi dengan cepat dengan budaya dan tradisi yang ada.
+          </p>
+          <ul class="profil__facts">
+            <li><span>Domisili</span>Kabupaten Bandung, Provinsi Jawa Barat</li>
+            <li><span>Email</span>diazzangga3@gmail.com</li>
+            <li><span>Telepon</span>+62 821 2330 6038</li>
+            <li><span>Instagram</span>@anggag__</li>
+            <li><span>LinkedIn</span>https://www.linkedin.com/in/angga-gustian-061312342</li>
+          </ul>
+        </div>
       </div>
+    </section>
+
+    <!-- ============ PENDIDIKAN ============ -->
+    <section id="pendidikan" class="section reveal">
+      <p class="section__label">02 — Pendidikan</p>
+      <ol class="timeline">
+        <li class="timeline__item reveal">
+          <div class="timeline__body">
+            <div class="timeline__photo">
+              <img src="assets/kuliah.jpeg" alt="Dokumentasi UIN Sunan Gunung Djati Bandung"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <div class="timeline__content">
+              <span class="timeline__date">2022 — 2026</span>
+              <h3>Universitas Islam Negeri Sunan Gunung Djati Bandung</h3>
+              <p>S1 Teknik Informatika · IPK 3.88/4.00</p>
+              <p class="muted">Tugas Akhir saya terfokus pada sistem AI untuk pendeteksian pada Gambar, juga telah
+                membangun beberapa projek dengan menghasilkan website dari beberapa dalam tugas maupun bisnis sehingga
+                ini sangat sejalur dalam rekrutment MagangHub ini dengan bidang yang saya pilih.</p>
+            </div>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <div class="timeline__body">
+            <div class="timeline__photo">
+              <img src="assets/sma.jpeg" alt="Dokumentasi SMAN 1 Ciparay"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <div class="timeline__content">
+              <span class="timeline__date">2019 — 2022</span>
+              <h3>SMAN 1 Ciparay</h3>
+              <p>Jurusan IPA · Nilai Rata-Rata Akhir 87.02/100</p>
+              <p class="muted">Pada saat saya SMA saya aktif dalam ekstrakulikuler Non-Akademik yaitu pada Bidang
+                Olahraga Karate yang sebelumnya saya mendaftar ke SMA ini juga menggunakan Jalur Prestasi Karate,
+                Saya telah menjuarai berbagai tingkat Kejuaraan dimulai dari Se-Kebaputen hingga Nasional. Dengan
+                Prestasi tertinggi saya yaitu pada saat mau menyelesaikan SMA ini
+                saya menjuarai Kejuaraan Nasional Piala Menteri Agama sebagai juara 1 Kata Beregu Putra dan Juara 2 Kata
+                perorangan Putra pada tahun 2022.
+              </p>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ PENGALAMAN ============ -->
+    <section id="pengalaman" class="section reveal">
+      <p class="section__label">03 — Pengalaman Kerja</p>
+      <p>Saya memiliki pengalaman Kerja pada saat saya duduk dibangku mahasiswa dengan detailnya sebagai berikut.</p>
+      <ol class="timeline">
+        <li class="timeline__item reveal">
+          <div class="timeline__body">
+            <div class="timeline__photo">
+              <img src="assets/magangmk.jpeg" alt="Dokumentasi magang di Mahkamah Konstitusi RI"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <div class="timeline__content">
+              <p class="section__label">Pusat Teknologi Informasi dan Komunikasi Mahkamah Konstitusi Republik Indonesia
+              </p>
+              <span class="timeline__date">Agustus 2026 — Februari 2027</span>
+              <h3>Programmer / Magang</h3>
+              <p class="muted">Membuat Sistem Informasi Manajemen Proyek untuk pengelolaan proyek pada pusat Teknologi
+                Informasi dan Komunikasi agar terkontrol juga terawasi dengan memperhatikan kesehatan pada pengerjaan
+                proyek dan juga memastikan pegawai tidak ada yang mengalami overload dalam pengerjaan task.</p>
+            </div>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <div class="timeline__body">
+            <div class="timeline__photo">
+              <img src="assets/cdc.jpeg" alt="Dokumentasi Career Development Center UIN Bandung"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <div class="timeline__content">
+              <p class="section__label">Career Development Center Universitas Islam Negeri Sunan Gunung Djati Bandung
+              </p>
+              <span class="timeline__date">September 2024 — Juni 2026</span>
+              <h3>PIC Media dan Desain / Mengelola media sosial CDC UIN Bandung pada Instagram, Youtube serta membuat
+                Pamflet atau Flayer untuk kegiatan kegiatan CDC UIN Bandung ini.</h3>
+              <p class="muted">Dokumentasi serta After Movie Kegiatan Ter arsipkan pada media sosial CDC juga pada saat
+                dikelola sama saya follower bertambah cukup signifikan dari semulanya 10,8 k menjadi 15k
+                serta pada awal awal magang di CDC ini saya telah menyelesaikan dalam pengelolaan database tracer studi
+                tahun anggaran 2024 sebanyak -+ 74 Jurusan di UIN Bandung
+              </p>
+            </div>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <div class="timeline__body">
+            <div class="timeline__photo">
+              <img src="assets/diskominfo.jpeg" alt="Dokumentasi Diskominfo Provinsi Jawa Barat"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <div class="timeline__content">
+              <p class="section__label">Dinas Komunikasi dan Informatika Provinsi Jawa Barat</p>
+              <span class="timeline__date">Juli 2024 — Januari 2025</span>
+              <h3>EGoverment / Magang</h3>
+              <p class="muted">Menyediakan Jaringan Internet untuk OPD OPD di Ruang Lingkup Pemerintah Provinsi jawa
+                Barat yang mengajukan sehingga dapat dimanfaatkan dengan baik oleh OPD OPD,
+                Melaksanakan Video Conference / Live Streaming dalam agenda kegiatan Pemerintah Provinsi Jawa Barat
+                dengan jobdsk detailnya sebagai kameramen, pengoprasian OBS / Vmix (software untuk pengelolan hasil
+                shoot kamera).
+              </p>
+            </div>
+          </div>
+        </li>
+      </ol>
+
+      <br>
+      <p class="section__label">04 — Pengalaman Organisasi</p>
+      <p>Saya memiliki pengalaman Organisasi pada saat saya masa kuliah didalam maupun diluar kampus sebagai berikut.
+      </p>
+      <ol class="timeline">
+        <li class="timeline__item reveal">
+          <div class="timeline__body">
+            <div class="timeline__photo">
+              <img src="assets/ipmakab.jpeg" alt="Dokumentasi IPMAKAB"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <div class="timeline__content">
+              <p class="section__label">Ikatan Pelajar dan Mahasiswa Kabupaten Bandung (IPMAKAB) periode 2025 - 2026</p>
+              <span class="timeline__date">Februari 2025 — Januari 2026</span>
+              <h3>Bendahara Umum</h3>
+              <p class="muted">Mengelola pengeluaran dan pemasukan keuangan organisasi, Membuat Draft Sponsor untuk
+                kegiatan IPMAKAB, membimbing anggota dalam penyusuan Rancangan Anggara Biaya dalam menjalankan Program
+                Kerja</p>
+            </div>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <div class="timeline__body">
+            <div class="timeline__photo">
+              <img src="assets/himatif.jpeg" alt="Dokumentasi HMJ Teknik Informatika"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <div class="timeline__content">
+              <p class="section__label">Himpunan Mahasiswa Jurusan Teknik Informatika periode 2025 - 2026</p>
+              <span class="timeline__date">April 2025 — Januari 2026</span>
+              <h3>Kepala Bidang Pengembangan Aparatur Organisasi</h3>
+              <p class="muted">Mengembangkan potensi mahasiswa jurusan teknik informatika dengan mengadakan latihan
+                kepemimpinan mahasiswa yang dibagi menjadi 2 kategori yaitu untuk mahasiswa baru (Ospek Jurusan) dan
+                lanjut (Informatics Leadership Class),
+                Mestabilisasikan kondisi organisasi bila memang ada penurunan karakteristik organisasi,
+                menyalurkan mahasiswa ke organisasi luar himpunan jurusan sehingga dapat mengontrol ketika menjabat di
+                luar organisasi himpunan jurusan.
+              </p>
+            </div>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <div class="timeline__body">
+            <div class="timeline__photo">
+              <img src="assets/dema.jpeg" alt="Dokumentasi DEMA Fakultas Sains dan Teknologi"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <div class="timeline__content">
+              <p class="section__label">Dewan Eksekutif Mahasiswa Fakultas Sains dan Teknologi</p>
+              <span class="timeline__date">Agustus 2023 — April 2024</span>
+              <h3>Anggota Bidang Sosial dan Masyarakat</h3>
+              <p class="muted">Ketua Pelaksana pada Pengabdian Kepada Masyarakat secara langsung yang dilaksanakan
+                selama 10 Hari pada tanggal 1 - 10 Februari 2024 di Kp Merak Dampit Desa Cimenyan Kecamatan Cimenyan,
+                Meng angtualisasikan program kerja dengan tema khusus membudayakan kembali batik dengan membuat
+                ketentuan dipakai setiap hari rabu untuk mahasiswa fakultas sains dan teknologi UIN Sunan Gunung Djati
+                Bandung,
+                Melaksanakan Penyaluran Uang Kas dan Sponsor kepada Yayasan Yatim Piatu guna dimanfaat kan oleh orang
+                yang lebih mementingkan.
+              </p>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ PROYEK ============ -->
+    <section id="proyek" class="section reveal">
+      <p class="section__label">05 — Proyek</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Deteksi Gambar Pornografi</h3>
+          <p>Dapat mendeteksi gambar dengan objek yang termasuk pada gambar pornografi dan meng klasifikasikannya,
+            Disini saya menggunakan bahasa pemrograman python karena leebih mudah dipahami dengan memanfaatkan dataset
+            dari hasil agregasi 3 sumber opensource,
+            dan hasilnya sesuai dengan tujuannya yaitu sistem dapat mendeteksi gambar yang dikategorikan pornografi
+            sesuai regulasi yang berlaku di Indonesia.</p>
+          <div class="card__tags">
+            <span>Python</span><span>AI Engineer</span><span>Deep Learning</span><span>Image Detection</span>
+          </div>
+          <a href="https://github.com/diazzzz2020/DeteksiGambarPornografi.github.io.git" class="card__link">Lihat
+            repositori →</a>
+        </article>
+        <article class="card">
+          <h3>Deteksi Ujaran Kebencian</h3>
+          <p>Membuat sistem yang dapat meng automatisasi pada teks terkait ujaran kebencian yang sekarang ini sudah
+            banyak terjadi di media sosial,
+            pada proyek ini kami menggunakan bahasa pemrograman HTML sebagai halaman utamanya dan juga python sebagai
+            pemrosesan untuk menampilkan hasil setelah di proceesing dan kami meng scraping data dengan total 12 ribu
+            teks dari berbagai komentar di sosial media terkait ujaran kebencian,
+            untuk hasilnya sistem dapat mendeteksi kalimat atau komentar yang dapat dikategorikan bahwa kalimat tersebut
+            merupakan ujaran kebencian.</p>
+          <div class="card__tags">
+            <span>HTML</span><span>UI/UX</span><span>python</span><span>NLP</span>
+          </div>
+          <a href="https://github.com/diazzzz2020/Hate-Specch-UAS.git" class="card__link">Lihat repositori →</a>
+        </article>
+        <article class="card">
+          <h3>Sistem Informasi Wifi Publik (SIWAP) Jawa Barat</h3>
+          <p>Dikarenakan belum tersedianya sistem informasi terkait penyediaan wifi publik gratis yang disediakan oleh
+            DISKOMINFO Jawa Barat, Disini Kami mencoba untuk membangun sistem informasi berbasis mobile untuk infirmasi
+            terkait titik titik lokasi wifi publik tersedia di wilayah Jawa Barat,
+            Ini merupakan projek tim dimana saya memiliki peran sebagai Project Manager yang tugasnya membuat konsepan
+            serta membuat rancangan untuk diterapkan yang nantinya akan diimplementasikan oleh tim dan untuk data lokasi
+            bersumber dari DISKOMINFO Jawa Barat tahun 2024,
+            Hasil dari proyek ini adah terbangunnya sistem informasi berbasis mobile aplikasi untuk penyediaan informasi
+            wifi publik di wilayah Jawa Barat pada tahun 2024.</p>
+          <div class="card__tags">
+            <span>Flutter</span><span>Dart</span><span>Mobile Aplication</span><span>Information
+              System</span><span>Project Manager</span>
+          </div>
+          <a href="https://github.com/diazzzz2020/SIWAP.git" class="card__link">Lihat repositori →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PRESTASI ============ -->
+    <section id="prestasi" class="section reveal">
+      <p class="section__label">06 — Prestasi &amp; Sertifikasi</p>
+      <div class="prestasi-list">
+        <div class="prestasi-item reveal">
+          <div class="prestasi-item__photo">
+            <img src="assets/karate.jpeg" alt="Dokumentasi Nama Kompetisi"
+              onerror="this.parentElement.style.display='none'">
+          </div>
+          <div class="prestasi-item__content">
+            <span class="mono">2019 - 2022</span>
+            <p>Juara 1 Kata Perorangan Putra — KEJURNAS BKC PIALA MENTERI AGAMA</p>
+            <a class="prestasi-item__link" href="assets/prestasi.pdf" target="_blank" rel="noopener">Lihat Sertifikat
+              ↗</a>
+          </div>
+        </div>
+        <div class="prestasi-item reveal">
+          <div class="prestasi-item__photo">
+            <img src="assets/pasas.png" alt="Dokumentasi Sertifikasi" onerror="this.parentElement.style.display='none'">
+          </div>
+          <div class="prestasi-item__content">
+            <span class="mono">2025</span>
+            <p>Certified International Specialist in Data Engineering — Pasas Institute</p>
+            <a class="prestasi-item__link" href="assets/cisde-pasas.pdf" target="_blank" rel="noopener">Lihat Sertifikat
+              ↗</a>
+          </div>
+        </div>
+        <div class="prestasi-item reveal">
+          <div class="prestasi-item__photo">
+            <img src="assets/Sertifikat ICT Specialist Excel.jpeg" alt="Dokumentasi Penghargaan"
+              onerror="this.parentElement.style.display='none'">
+          </div>
+          <div class="prestasi-item__content">
+            <span class="mono">2024</span>
+            <p>Sertifikasi Specialist Microsoft Office Excel — PTIPD UIN Bandung x Lumina Eka Optima</p>
+            <a class="prestasi-item__link" href="assets/Sertifikat ICT Specialist Excel.jpeg" target="_blank"
+              rel="noopener">Lihat Sertifikat ↗</a>
+          </div>
+        </div>
+        <div class="prestasi-item reveal">
+          <div class="prestasi-item__photo">
+            <img src="assets/jfls.png" alt="Dokumentasi Penghargaan" onerror="this.parentElement.style.display='none'">
+          </div>
+          <div class="prestasi-item__content">
+            <span class="mono">2023/2024</span>
+            <p>Penerima Beasiswa JFLS tahun 2023/2024 oleh Pemerintah Provinsi Jawa Barat</p>
+            <a class="prestasi-item__link"
+              href="https://www.instagram.com/reel/C_7h50VhAvN/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+              target="_blank" rel="noopener">Lihat Dokumentasi ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="section__label section__label--sub">Keahlian</p>
+      <div class="skills">
+        <span>UI/UX Designer</span><span>Internet Network</span><span>FrontEnd Develover</span>
+        <span>Public Relations</span><span>Leadership</span><span>Effective Communication</span>
+        <span>Graphics Designer</span><span>AI Engineer</span><span>Image Processing</span><span>Data Engineer</span>
+        <span>Laravel</span><span>React.js</span><span>CodeIgniter</span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ KONTAK ============ -->
+  <footer id="kontak" class="footer reveal">
+    <p class="section__label">07 — Kontak</p>
+    <h2>Mari terhubung.</h2>
+    <div class="footer__links">
+      <a href="https://wa.me/+6282123306038">WhatsApp</a>
+      <a href="mailto:diazzangga3@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/angga-gustian-061312342" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/diazzzz2020" target="_blank" rel="noopener">GitHub</a>
     </div>
-    <div class="prestasi-item reveal">
-      <div class="prestasi-item__photo">
-        <img src="assets/Sertifikat ICT Specialist Excel.jpeg" alt="Dokumentasi Penghargaan" onerror="this.parentElement.style.display='none'">
-      </div>
-      <div class="prestasi-item__content">
-        <span class="mono">2024</span>
-        <p>Sertifikasi Specialist Microsoft Office Excel — PTIPD UIN Bandung x Lumina Eka Optima</p>
-        <a class="prestasi-item__link" href="assets/Sertifikat ICT Specialist Excel.jpeg" target="_blank" rel="noopener">Lihat Sertifikat ↗</a>
-      </div>
-    </div>
-    <div class="prestasi-item reveal">
-      <div class="prestasi-item__photo">
-        <img src="assets/jfls.png" alt="Dokumentasi Penghargaan" onerror="this.parentElement.style.display='none'">
-      </div>
-      <div class="prestasi-item__content">
-        <span class="mono">2023/2024</span>
-        <p>Penerima Beasiswa JFLS tahun 2023/2024 oleh Pemerintah Provinsi Jawa Barat</p>
-        <a class="prestasi-item__link" href="https://www.instagram.com/reel/C_7h50VhAvN/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" rel="noopener">Lihat Dokumentasi ↗</a>
-      </div>
-    </div>
-  </div>
+    <p class="footer__meta">made by Angga Gustian</p>
+  </footer>
 
-  <p class="section__label section__label--sub">Keahlian</p>
-  <div class="skills">
-    <span>UI/UX Designer</span><span>Internet Network</span><span>FrontEnd Develover</span>
-    <span>Public Relations</span><span>Leadership</span><span>Effective Communication</span>
-    <span>Graphics Designer</span><span>AI Engineer</span><span>Image Processing</span><span>Data Engineer</span>
-  </div>
-</section>
-
-</main>
-
-<!-- ============ KONTAK ============ -->
-<footer id="kontak" class="footer reveal">
-  <p class="section__label">07 — Kontak</p>
-  <h2>Mari terhubung.</h2>
-  <div class="footer__links">
-    <a href="https://wa.me/+6282123306038">WhatsApp</a>
-    <a href="mailto:diazzangga3@gmail.com">Email</a>
-    <a href="https://www.linkedin.com/in/angga-gustian-061312342" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="https://github.com/diazzzz2020" target="_blank" rel="noopener">GitHub</a>
-  </div>
-  <p class="footer__meta">made by Angga Gustian</p>
-</footer>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="script.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
 </body>
+
 </html>
